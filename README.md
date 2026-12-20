@@ -88,6 +88,34 @@ lists or deleting customer data.
 
 ---
 
+## Future plans
+
+What we're working towards, in order. Nothing here is built yet.
+
+**Next: run it securely in the cloud**
+
+1. **Move to the cloud.** One central Kiakia on AWS in the EU, so it works without a laptop being on.
+2. **Approved laptops only.** Only laptops the admin approves can reach Kiakia, and access can be removed in one click.
+3. **Encrypt message texts too.** Messages join customer details in being encrypted, with the master key kept in a secure key vault.
+
+**Then: more platforms**
+
+4. **WhatsApp**, then **Instagram** and **Messenger**, through Meta's official business tools (this needs Meta's business approval first).
+
+**Then: work from Claude**
+
+5. **Kiakia in Claude.** Today an AI assistant on the same computer can already read waiting chats and propose replies. Next, a secure connection with its own sign-in, so the team can ask Claude "who's waiting?" or "draft a reply to Amaka" from anywhere. A person still presses Send.
+
+**Later**
+
+6. **Alerts and a daily summary**, including telling admins straight away when someone requests access.
+7. **Per-person stats**, such as each team member's response times.
+8. **Voice notes as text.** Customers' voice notes transcribed so they can be read and searched.
+9. **Payment links** sent from a chat, with the chat marked once paid.
+10. **A phone-friendly version** of the app.
+
+---
+
 ## About this demo
 
 - It runs entirely in your browser. There is no server.
